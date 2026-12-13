@@ -2,7 +2,9 @@
 
 App luyện đọc và chính tả tiếng Việt cho học sinh lớp 2, chạy ngay trên trình duyệt (iPhone, iPad, laptop).
 
-**Mở app:** https://cozyline.github.io/be-chinh-ta/
+**Mở app lớp 2:** https://cozyline.github.io/be-chinh-ta/
+
+**Mở app lớp 3:** https://cozyline.github.io/be-chinh-ta/lop3/ (cùng tính năng; mặc định đọc mỗi câu 3 lần, cách nhau 8 giây; luyện thêm các vần an/ang, en/eng, ăn/ăng, ân/âng, iu/ưu, uôn/uông, oay/oai, ui/uôi. Bài và tiến độ lưu riêng, không lẫn với bản lớp 2.)
 
 ## Tính năng
 
